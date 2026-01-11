@@ -1,0 +1,1 @@
+Widget en construction mais déjà fonctionnel sur FRSKY HORUS X10S ISRM
