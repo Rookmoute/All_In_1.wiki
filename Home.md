@@ -13,6 +13,12 @@ En construction mais déjà fonctionnel sur FRSKY HORUS X10S ISRM
 <img width="242" height="135" alt="image" src="https://github.com/user-attachments/assets/6b2ea065-5b00-496a-9292-eb6ebb153f1d" />
 <img width="242" height="135" alt="image" src="https://github.com/user-attachments/assets/205d6f6b-ef8c-4fa9-a4a0-417f8d3c35cb" />
 
+***
+<img width="383" height="217" alt="image" src="https://github.com/user-attachments/assets/9e7ef809-7ba9-4b81-aeba-e49bc1355415" />
+<img width="383" height="217" alt="image" src="https://github.com/user-attachments/assets/9e64857c-fa3c-45ae-be78-f2a7952eb638" />
+
+
+
 
 
 
