@@ -7,6 +7,8 @@
 
 [Documentation EN](https://github.com/Rookmoute/All_In_1/wiki/Documentation-EN)
 
+[Ecrans](https://github.com/Rookmoute/All_In_1/wiki/Ecrans)
+
 
 
 
